@@ -1,0 +1,77 @@
+
+:root{--ink:#1f2a33;--sun:#f5b800;--bg:#eceff1}
+body{background:var(--bg);font-family:"Segoe UI",Arial,sans-serif;color:var(--ink)}
+.topbar{background:#10171d;color:#cfd8dc;font-size:14px;padding:6px 0}.topbar a{color:var(--sun);text-decoration:none}
+.menubar{background:var(--ink);position:sticky;top:0;z-index:50}.menubar .container{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;padding:6px 0}
+.logo img{height:52px;width:52px;border-radius:50%;object-fit:cover;border:2px solid var(--sun)}
+.menu{list-style:none;margin:0;padding:0;display:flex}.menu a{display:block;color:#fff;text-decoration:none;padding:16px 14px;border-bottom:4px solid transparent;transition:.2s}
+.menu a:hover,.menu a.active{border-color:var(--sun);background:#2a3944;color:var(--sun)}
+.menubar .logo,.menubar .logo:hover,.menubar .logo:visited{color:#f97316;text-decoration:none;font-size:24px;font-weight:800;display:flex;align-items:center;gap:10px}
+#burger,.burger{display:none}.burger{color:#fff;font-size:30px;cursor:pointer}
+@media(max-width:991px){.burger{display:block}.menu{display:none;flex-direction:column;width:100%}#burger:checked~.menu{display:flex}}
+.arm{animation:lift 4s ease-in-out infinite alternate;transform-origin:120px 156px}.hook{animation:swing 4s ease-in-out infinite alternate}
+.wheel{animation:spin 2s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes lift{to{transform:rotate(-12deg)}}@keyframes swing{from{transform:translateY(0)}to{transform:translateY(70px)}}@keyframes spin{to{transform:rotate(360deg)}}
+.ttl{border-left:8px solid var(--sun);padding-left:12px;margin:30px 0 20px;font-weight:800}
+.box{background:#fff;border-radius:8px;padding:22px;box-shadow:0 2px 8px #0002;transition:.2s}.box:hover{transform:translateY(-5px)}
+.box>i{font-size:38px;color:var(--sun);background:var(--ink);padding:6px 12px;border-radius:8px;display:inline-block;margin-bottom:10px}
+.authbox{max-width:420px;margin:auto;background:#fff;padding:25px;border-radius:8px}
+.gal{width:150%;height:260px;object-fit:cover}
+footer{background:#10171d;color:#cfd8dc;padding:20px 0}footer a{color:var(--sun)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.box img{height:260px;object-fit:cover;width:100%}
+.hero{background:linear-gradient(90deg,#1f2a33ee 0%,#1f2a33aa 45%,#1f2a3333 100%),url(../nuur\ zurag.jpg) right center/cover no-repeat;color:#fff;padding:110px 0;min-height:580px;overflow:hidden}
+.hero h1{font-weight:800;font-size:2.6rem;text-shadow:0 2px 8px #0008;min-height:110px}
+.hero-form{max-width:380px;margin-left:auto;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;padding:24px;border-radius:10px;border:1px solid rgba(255,255,255,.35);border-top:5px solid var(--sun);box-shadow:0 10px 30px #0005}
+.hero-form h4{font-weight:800;margin-bottom:14px;text-shadow:0 2px 8px #000a}
+.hero-form a{color:var(--sun)}
+.hero-form .form-control{background:rgba(255,255,255,.85);border:0}
+footer{background:#000;color:#cfd8dc;padding:28px 0;margin-top:0;border-top:4px solid var(--sun);font-size:15px}
+footer .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+footer a{color:var(--sun);text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer i{color:var(--sun)};
+.work-time{background:#fff;border-left:6px solid var(--sun);border-radius:8px;padding:18px;margin-top:20px;box-shadow:0 2px 8px #0002}
+.work-time h5{font-weight:800;margin-bottom:12px}
+.work-time .row b{display:block;font-size:38px;color:#f97316}
+.work-time .row span{color:#607d8b}
+.vehicles{display:flex;flex-wrap:wrap;gap:8px}
+.veh{background:#fff3e0;border:1px solid #f97316;color:#7c2d12;border-radius:20px;padding:5px 12px;font-size:14px;font-weight:600}
+.veh i{color:#f97316;background:none;padding:0;margin:0;font-size:15px;display:inline}
+.box .btn-warning{font-weight:700}
+.s-img{width:100%;height:200px;object-fit:cover;border-radius:8px;margin-bottom:14px}
+.box h5 a{color:inherit;text-decoration:none}
+.box h5 a:hover{color:#f97316;text-decoration:underline}
+.detail-img{width:100%;height:170px;object-fit:cover;border-radius:8px}
+.veh-hint{display:inline-block;margin-top:6px;padding:6px 14px;border:1px dashed #ffd23f;border-radius:20px;color:#ffd23f;font-weight:700;font-size:14px}
+.veh-hint i{animation:bounce 1.2s infinite}
+@keyframes bounce{50%{transform:translateY(4px)}}
+.veh-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;max-height:0;opacity:0;overflow:hidden;transition:max-height .6s ease,opacity .5s ease,margin .4s}
+.featured:hover .veh-list,.featured.open .veh-list{max-height:420px;opacity:1;margin-top:14px}
+.featured:hover .veh-hint,.featured.open .veh-hint{display:none}
+.veh-item{background:#fff;color:#7c2d12;border-radius:10px;padding:14px 10px;text-align:center;text-decoration:none;transition:.2s;display:block}
+.veh-item i{display:block;font-size:30px;color:#f97316;background:none;padding:0;margin:0 0 6px}
+.veh-item b{display:block}
+.veh-item small{color:#78716c}
+.veh-item:hover{background:#ffd23f;transform:translateY(-4px)}
+.vd{position:relative;display:inline-block;margin:6px 0}
+.vd-btn{display:flex;align-items:center;gap:8px;background:#f97316;color:#fff;border:0;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;box-shadow:0 3px 0 #c2410c}
+.vd-btn:hover{background:#ea580c}
+.vd-btn i{background:none;padding:0;margin:0;font-size:16px;color:#fff;display:inline}
+.vd-arrow{transition:.25s}
+.vd.open .vd-arrow{transform:rotate(180deg)}
+.vd-menu{position:absolute;left:0;top:calc(100% + 8px);min-width:290px;background:#fff;border-radius:10px;box-shadow:0 12px 32px #0004;padding:8px;z-index:30;opacity:0;visibility:hidden;transform:translateY(-8px);transition:.2s}
+.vd.open .vd-menu{opacity:1;visibility:visible;transform:none}
+.vd-menu a{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:8px;color:#1f2a33;text-decoration:none;font-size:16px}
+.vd-menu a i{background:none;padding:0;margin:0;font-size:20px;color:#f97316;display:inline}
+.vd-menu a:hover{background:#fff3e0}
+.gallery-img {
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  box-shadow: 0 2px 8px rgba(0,0,0,.15);
+  float: left;
+}
